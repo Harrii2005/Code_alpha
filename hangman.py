@@ -21,7 +21,6 @@ while attempts > 0 and "_" in guessed_word:
 
     else:
         attempts -= 1
-        print("Wrong Guess!")
 
 if "_" not in guessed_word:
     print("\nCongratulations!")
